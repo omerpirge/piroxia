@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "StoryDesk",
-  "short_name": "StoryDesk",
+  "name": "Piroxia",
+  "short_name": "Piroxia",
   "description": "Metin projelerini yaz, seslendirme metni olarak oku ve kamerayla kaydet. Veriler cihazında kalır; isteğe bağlı Google Drive eşitlemesi.",
   "lang": "tr",
   "dir": "ltr",
